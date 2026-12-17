@@ -51,8 +51,8 @@
 
 | Project | Description | Tech Stack |
 |--------|-------------|------------|
-| [ResumeParserAI](https://github.com/Mayankk004) | Asynchronous batch resume parser and hybrid semantic-keyword search engine featuring HNSW vector indexing (`pgvector`), BM25 ranking, and structured LLM extraction. | FastAPI, PostgreSQL (`pgvector`), React 19, `rank-bm25`, Gemini API |
-| [Movie Recommendation System](https://github.com/Mayankk004/Movie_Rec_System) | Full-stack movie recommendation platform and hybrid engine combining Content-Based & Collaborative Filtering on 33M+ MovieLens ratings (RMSE **1.05**). | Python, FastAPI, React.js, PostgreSQL, Scikit-learn, Pandas |
+| [ResumeParserAI](https://github.com/Mayankk004/Resume-Parser) | Asynchronous batch resume parser and hybrid semantic-keyword search engine featuring HNSW vector indexing (`pgvector`), BM25 ranking, and structured LLM extraction. | FastAPI, PostgreSQL (`pgvector`), React 19, `rank-bm25`, Gemini API |
+| [Two-Stage Movie Retrieval](https://github.com/Mayankk004/two-stage-movie-retrieval) | Full-stack movie recommendation platform and two-stage retrieval engine combining candidate generation and ranking across 33M+ MovieLens ratings (RMSE **1.05**). | Python, FastAPI, React.js, PostgreSQL, Scikit-learn, Pandas |
 | [Astro Health Monitor](https://astro-health-monitor-snowy.vercel.app) | Real-time astronaut telemetry and medical triage dashboard built during the 36-hour NASA Space Apps Challenge, featuring Mars mission triage rules and an AI assistant. | JavaScript, React.js, Vitest, Gemini AI, Vercel |
 
 ---
@@ -71,7 +71,7 @@
   <a href="https://www.linkedin.com/in/mayank-kumar-562686218/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:mayank22285@iiitd.ac.in">
+  <a href="mailto:mayankk2306@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/Mayankk004">
