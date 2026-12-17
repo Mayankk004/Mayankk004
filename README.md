@@ -1,6 +1,6 @@
 <!-- Profile Header -->
 <h1 align="center">Hi, I'm Mayank Kumar</h1>
-<h3 align="center">🚀 Software Developer | Data Science Enthusiast | Problem Solver</h3>
+<h3 align="center">🚀 Full-Stack Developer | Backend & AI Systems | Problem Solver</h3>
 
 <p align="center">
   <a href="https://github.com/Mayankk004">
@@ -14,10 +14,10 @@
 ---
 
 ## 👨‍💻 About Me
-- B.Tech CS student at **IIIT Delhi**
-- Passionate about **backend systems, data-driven applications, and scalable software**
-- Exploring **AI, Data Science, and Full-Stack Development**
-- Open to **research, collaborations, and innovative projects**
+- B.Tech CSSS (Computer Science & Social Science) graduate from **IIIT Delhi**
+- Passionate about **backend architecture, AI/ML retrieval pipelines, and scalable full-stack applications**
+- Experienced in building **asynchronous APIs, hybrid search engines, and containerized cloud deployments**
+- Open to **Software Engineering roles, collaborations, and innovative projects**
 
 ---
 
@@ -26,13 +26,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
 
 ---
@@ -50,17 +51,17 @@
 
 | Project | Description | Tech Stack |
 |--------|-------------|------------|
-| [Movie Recommendation System](https://github.com/Mayankk004/Movie_Rec_System) | Hybrid recommender using Content-Based + Collaborative Filtering (MovieLens dataset, 33M+ ratings). Achieved RMSE **1.05** with embedding-based CF. | Python, Pandas, Scikit-learn, Matplotlib |
-| [Amazon Clone](https://github.com/Mayankk004/Sasta_Amazon) | Full-stack e-commerce platform with role-based access (Admin, Seller, Customer). Features: cart, checkout, discounts, order tracking. | Django, React.js, MySQL |
-| [CyanoHAB Prediction Model](https://github.com/Mayankk004) | Satellite-based system for **harmful algal bloom (HAB) detection** using Sentinel-3 OLCI datasets. Focus on preprocessing, bloom analysis, and ML-based prediction. | Python, NumPy, Pandas, Matplotlib, Remote Sensing |
+| [ResumeParserAI](https://github.com/Mayankk004) | Asynchronous batch resume parser and hybrid semantic-keyword search engine featuring HNSW vector indexing (`pgvector`), BM25 ranking, and structured LLM extraction. | FastAPI, PostgreSQL (`pgvector`), React 19, `rank-bm25`, Gemini API |
+| [Movie Recommendation System](https://github.com/Mayankk004/Movie_Rec_System) | Full-stack movie recommendation platform and hybrid engine combining Content-Based & Collaborative Filtering on 33M+ MovieLens ratings (RMSE **1.05**). | Python, FastAPI, React.js, PostgreSQL, Scikit-learn, Pandas |
+| [Astro Health Monitor](https://astro-health-monitor-snowy.vercel.app) | Real-time astronaut telemetry and medical triage dashboard built during the 36-hour NASA Space Apps Challenge, featuring Mars mission triage rules and an AI assistant. | JavaScript, React.js, Vitest, Gemini AI, Vercel |
 
 ---
 
-
 ## 🏆 Achievements
 
-- Placed **Top 15** in IIITD GDSC Bootcamp  
-- Multiple academic & project-based recognitions  
+- Advanced to Round 2 of **Flipkart GRiD** (Top 2% out of 500,000+ participants)
+- Placed **Top 15** in **IIITD GDSC Bootcamp**  
+- Multiple academic & hackathon recognitions  
 
 ---
 
